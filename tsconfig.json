@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    /* Language and Environment */
+    "target": "ES2020",                           // modern JS features
+    "lib": ["ES2020"],                            // use modern standard library
+    "module": "commonjs",                         // commonjs for Node (use "NodeNext" if you prefer ESM)
+    "moduleResolution": "node",                   // resolves node_modules correctly
+
+    /* Type Handling */
+    "strict": true,                               // enables all strict type-checking
+    "esModuleInterop": true,                      // allows `import express from "express"`
+    "allowSyntheticDefaultImports": true,         // enables default imports for CJS modules
+    "forceConsistentCasingInFileNames": true,     // prevents case-related import bugs
+    "skipLibCheck": true,                         // skip type-checking .d.ts files for speed
+
+    /* Output */
+    "outDir": "dist",                             // compiled JS output
+    "rootDir": "src",                             // your source files
+    "sourceMap": true,                            // generate source maps for debugging
+
+    /* Node 18+ features */
+    "resolveJsonModule": true,                    // allow importing JSON files
+    "types": ["node"]                             // include Node.js typings
+  },
+  "include": ["src/**/*.ts"],                     // include all TS files in src
+  "exclude": ["node_modules", "dist"]             // exclude build output & deps
+}
